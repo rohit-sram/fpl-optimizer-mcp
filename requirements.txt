@@ -1,0 +1,25 @@
+numpy
+pandas
+requests
+pulp
+tqdm
+pyarrow
+fastparquet
+scikit-learn
+scipy
+xgboost
+lightgbm
+optuna
+joblib
+matplotlib
+seaborn
+tabulate
+jupyter
+notebook
+ipykernel
+python-dateutil
+pytz
+
+# optional
+chromadb
+sentence-transformers
